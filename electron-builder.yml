@@ -39,6 +39,9 @@ linux:
     - AppImage
     - deb
   category: Utility
+  # The window's app_id is the package's desktopName, so the launcher matches
+  # a running window to this entry (and so to its icon) on Wayland.
+  syncDesktopName: true
   maintainer: Gary Frattarola <garyf@parkviewlab.ai>
 npmRebuild: false
 # Ship the generated license/notice bundle (run `npm run legal` first; build:dist
