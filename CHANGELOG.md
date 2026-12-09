@@ -4,6 +4,17 @@ All notable changes to this project are recorded here.
 
 ## [Unreleased]
 
+## [v3.5.5] - 2026-12-08
+
+### Highlights
+
+Download tiles on the release page now build their links directly from the release tag stamped into the page at deploy time, so they download the installer instead of falling back to the release page once GitHub's unauthenticated API rate limit is exhausted; without JavaScript, or on an unstamped preview, they still point at `/releases/latest`, and this takes effect when the site is redeployed for the next release. The Linux `.deb` now installs the application icon at the sizes the hicolor theme actually lists (16 through 512 px) rather than only 1024x1024, and the window's Wayland app_id is synced to the desktop entry name, so the app's own icon appears in the GNOME Dock and the app switcher instead of the generic one.
+
+### Bug fixes
+
+- Download links built from the page's release, without the GitHub API (#113)
+- Install the icon in the sizes the Linux icon theme lists, and name the window (#114)
+
 ## [v3.5.4] - 2026-10-01
 
 ### Highlights
