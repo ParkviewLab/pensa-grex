@@ -57,10 +57,12 @@ SPDX-License-Identifier = "OFL-1.1"
 
 # App icon — PensaGrex atomic-age mark (a three-orbit atom over a Googie task
 # screen), all rights reserved. icon.svg (azure/day) is the regen source and is
-# what electron-builder expands into the platform .icns/.ico/PNG; icon.png (1024²)
-# is rendered from it; icon-night.svg is the navy alternate, kept for future use.
+# what electron-builder expands into the platform .icns/.ico; icon.png (1024²)
+# is rendered from it; icons/ holds the Linux sizes (16 to 512 px), downscaled
+# from icon.png, since the hicolor icon theme lists no 1024 px size;
+# icon-night.svg is the navy alternate, kept for future use.
 [[annotations]]
-path = ["build/icon.png", "build/icon.svg", "build/icon-night.svg", "site/assets/icon.svg", "site/assets/icon-night.svg"]
+path = ["build/icon.png", "build/icon.svg", "build/icons/**", "build/icon-night.svg", "site/assets/icon.svg", "site/assets/icon-night.svg"]
 SPDX-FileCopyrightText = "2026 Gary Frattarola <garyf@parkviewlab.ai>"
 SPDX-License-Identifier = "LicenseRef-AllRightsReserved"
 
